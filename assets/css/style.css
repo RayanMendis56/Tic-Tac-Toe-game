@@ -20,3 +20,22 @@ body {
     width: 225px;
     margin: auto;
 }
+button {
+    background: linear-gradient(135deg, #f7e96c 0%, #8fcf61 100%);
+    border: 2px solid #6aa64b;
+    border-radius: 8px;
+    color: #163d12;
+    padding: 10px 18px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+button:active {
+    transform: translateY(0);
+}
